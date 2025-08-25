@@ -1,0 +1,131 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2025-08-23 12:45+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#: equiz/settings.py:124
+msgid "English"
+msgstr "انگلیسی"
+
+#: equiz/settings.py:125
+msgid "Persian"
+msgstr "فارسی"
+
+#: home_module/templates/home_module/index.html:6
+msgid "home"
+msgstr "خانه"
+
+#: home_module/templates/home_module/index.html:10
+msgid "Welcome to Home"
+msgstr "به خانه خوش خوش آمدید"
+
+#: quiz_module/models.py:11
+msgid "title"
+msgstr "موضوع"
+
+#: quiz_module/models.py:12
+msgid "creation date"
+msgstr "تاریج ایجاد"
+
+#: quiz_module/models.py:13
+msgid "modify date"
+msgstr "تاریج ویرایش"
+
+#: quiz_module/models.py:14
+msgid "is / is'nt deleted"
+msgstr "حذف شده / نشده"
+
+#: quiz_module/models.py:15
+msgid "uuid"
+msgstr "شناسه"
+
+#: quiz_module/models.py:20
+msgid "created by"
+msgstr "ساخته شده توسط"
+
+#: quiz_module/models.py:28
+msgid "Quiz"
+msgstr "امتحان"
+
+#: quiz_module/models.py:29
+msgid "Quizzes"
+msgstr "امتحانات"
+
+#: quiz_module/models.py:33
+msgid "question"
+msgstr "سوال"
+
+#: quiz_module/models.py:34
+msgid "first answer"
+msgstr "گزینه اول"
+
+#: quiz_module/models.py:35
+msgid "seconde answer"
+msgstr "گزینه دوم"
+
+#: quiz_module/models.py:36
+msgid "third answer"
+msgstr "گزینه سوم"
+
+#: quiz_module/models.py:37
+msgid "fourth answer"
+msgstr "گزینه چهارم"
+
+#: quiz_module/models.py:40
+#, fuzzy
+#| msgid "fourth answer"
+msgid "correct answer"
+msgstr "گزینه چهارم"
+
+#: quiz_module/models.py:44
+msgid "A"
+msgstr "الف"
+
+#: quiz_module/models.py:45
+msgid "B"
+msgstr "ب"
+
+#: quiz_module/models.py:46
+msgid "C"
+msgstr "ج"
+
+#: quiz_module/models.py:47
+msgid "D"
+msgstr "د"
+
+#: quiz_module/models.py:55
+#, fuzzy
+#| msgid "equiz"
+msgid "for quiz"
+msgstr "ایکویز"
+
+#: quiz_module/models.py:65
+msgid "Quiz questions"
+msgstr "سوالات امتحان"
+
+#: quiz_module/models.py:66
+msgid "Quizzes questions"
+msgstr "سوالات امتحانات"
+
+#, fuzzy
+#~| msgid "home"
+#~ msgid "home_page"
+#~ msgstr "خانه"
+
+#~ msgid "assigned quiz"
+#~ msgstr "برای امتحان"
